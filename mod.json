@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0-alpha.2",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
@@ -8,7 +8,7 @@
 	},
 	"id": "hbg1010.iconsteal",
 	"name": "Icon Stealer",
-	"version": "v1.1.2",
+	"version": "v1.0",
 	"developer": "Hbg1010",
 	"description": "Copy other players icons!",
 	"dependencies": {
